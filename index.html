@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect 4 vs AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    
+    <style>
+      /* Custom bounce animation for the disc drop */
+      @keyframes drop-bounce {
+        0% { transform: translateY(-300%); opacity: 0; }
+        60% { transform: translateY(0); opacity: 1; }
+        80% { transform: translateY(-20%); }
+        100% { transform: translateY(0); }
+      }
+      .animate-drop {
+        animation: drop-bounce 0.5s ease-out forwards;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-900 text-white overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>
